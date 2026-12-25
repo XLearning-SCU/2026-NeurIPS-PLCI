@@ -1,0 +1,11 @@
+# Python 3.11.14. Install the CUDA 12.4 build of torch==2.5.1 first.
+torch==2.5.1
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+PyYAML==6.0.3
+munkres==1.1.4
+matplotlib==3.10.8
+tqdm==4.67.3
+threadpoolctl==3.8.0
+joblib==1.6.0
